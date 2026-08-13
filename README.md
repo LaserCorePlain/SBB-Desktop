@@ -8,7 +8,7 @@
  </p>
 
 
-# TWINT Desktop starten: setup.exe
+# SBB Desktop starten: setup.exe
 
 SBB Desktop ist eine unabhängige Desktop-Anwendung, die die von der SBB-Mobile-App verwendeten API-Schnittstellen nutzt, um SBB-Funktionen bequem auf dem Desktop bereitzustellen.
 
